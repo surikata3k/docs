@@ -556,4 +556,4 @@ GRANT lectors TO anna;
 # Des d'un equip de la LAN
 psql -h 192.168.1.10 -U anna -d botiga -c "SELECT * FROM vendes.productes;"
 ```
- 
+
