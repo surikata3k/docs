@@ -1,4 +1,4 @@
-# CheatSheet PostgreSQL 18 — Administració bàsica
+# CheatSheet PostgreSQL 18
 
 Referència ràpida per a l'administració d'usuaris, rols, bases de dades i permisos. Exemples pensats per a Ubuntu/Debian (paquet `postgresql-18`). Les dades d'exemple (xarxa, usuaris, BBDD, contrasenyes) s'han d'adaptar a cada cas.
 
